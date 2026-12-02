@@ -6,15 +6,15 @@ O colaborador registra um problema e acompanha o atendimento. O técnico organiz
 
 ## Situação atual
 
-As telas do MVP, autenticação, permissões, schema, repositórios, regras
-transacionais e o fluxo persistido do colaborador estão implementados. Os fluxos
-persistidos do técnico e da administração continuam nas próximas entregas.
+O MVP técnico está implementado: telas, autenticação, permissões, chamados,
+comentários, histórico, administração, busca, resumo, MySQL local e PostgreSQL
+Neon. A validação com pessoas permanece como atividade acadêmica externa.
 
 ## Tecnologias
 
 - HTML, CSS, JavaScript e Bootstrap na interface.
 - PHP puro, com organização MVC simplificada.
-- MySQL e PDO para acesso aos dados.
+- MySQL ou PostgreSQL Neon e PDO para acesso aos dados.
 - XAMPP para Apache/PHP e MySQL via XAMPP ou Docker no ambiente local.
 - Git e GitHub para versionamento; Figma para as telas.
 
@@ -54,6 +54,9 @@ Instruções completas: [configuração do XAMPP](docs/SETUP_XAMPP.md).
 Se o MySQL do XAMPP não estiver disponível, siga o
 [ambiente MySQL com Docker](docs/SETUP_DOCKER.md). Ele usa a porta `3307` e não
 altera os dados do XAMPP.
+
+Para publicação acadêmica, siga o [deploy gratuito no Render](docs/DEPLOY_RENDER.md)
+com o [PostgreSQL hospedado](docs/SETUP_POSTGRESQL.md).
 
 ## Estrutura
 
