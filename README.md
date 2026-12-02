@@ -59,6 +59,9 @@ Se o MySQL do XAMPP não estiver disponível, siga o
 [ambiente MySQL com Docker](docs/SETUP_DOCKER.md). Ele usa a porta `3307` e não
 altera os dados do XAMPP.
 
+Para publicação acadêmica, siga o [deploy gratuito no Render](docs/DEPLOY_RENDER.md)
+com o [PostgreSQL hospedado](docs/SETUP_POSTGRESQL.md).
+
 ## Estrutura
 
 ```text
