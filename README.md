@@ -6,15 +6,19 @@ O colaborador registra um problema e acompanha o atendimento. O técnico organiz
 
 ## Situação atual
 
-O MVP técnico está implementado: telas, autenticação, permissões, chamados,
-comentários, histórico, administração, busca, resumo, MySQL local e PostgreSQL
-Neon. A validação com pessoas permanece como atividade acadêmica externa.
+O MVP inclui autenticação por perfil, abertura e acompanhamento de chamados,
+fila técnica com atribuição e encerramento, cadastros administrativos e resumo
+dos atendimentos. Os fluxos do colaborador, do técnico e da administração usam
+dados persistidos.
+
+Veja o [relatório de validação do MVP](docs/TEST_REPORT.md) para consultar os
+cenários cobertos e as verificações externas pendentes.
 
 ## Tecnologias
 
 - HTML, CSS, JavaScript e Bootstrap na interface.
 - PHP puro, com organização MVC simplificada.
-- MySQL ou PostgreSQL Neon e PDO para acesso aos dados.
+- PDO com MySQL local ou [PostgreSQL configurado por variável de ambiente](docs/SETUP_POSTGRESQL.md).
 - XAMPP para Apache/PHP e MySQL via XAMPP ou Docker no ambiente local.
 - Git e GitHub para versionamento; Figma para as telas.
 
