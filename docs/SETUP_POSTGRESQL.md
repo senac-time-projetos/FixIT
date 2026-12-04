@@ -33,9 +33,9 @@ Contas fictícias iniciais:
 
 | Perfil | E-mail | Senha inicial |
 | --- | --- | --- |
-| Colaborador | `mariana@fixit.test` | `FixIT@Colab2026` |
-| Técnico | `douglas@fixit.test` | `FixIT@Tecnico2026` |
-| Administrador | `admin@fixit.test` | `FixIT@Admin2026` |
+| Colaborador | `mariana@fixit.test` | `teste123` |
+| Técnico | `douglas@fixit.test` | `teste123` |
+| Administrador | `admin@fixit.test` | `teste123` |
 
 Troque a senha administrativa após o primeiro acesso compartilhado. O seed não
 sobrescreve hashes de contas já existentes.
