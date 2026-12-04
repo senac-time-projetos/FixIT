@@ -31,7 +31,7 @@ foreach (['usuarios', 'categorias', 'chamados', 'comentarios', 'historico_chamad
 }
 postgresqlSupportAssert(str_contains($seed, "'admin@fixit.test'"), 'seed precisa incluir administrador');
 preg_match("/'Administrador FixIT', 'admin@fixit\.test', '([^']+)'/", $seed, $matches);
-postgresqlSupportAssert(isset($matches[1]) && password_verify('FixIT@Admin2026', $matches[1]), 'administrador precisa usar hash bcrypt válido');
+postgresqlSupportAssert(isset($matches[1]) && password_verify('teste123', $matches[1]), 'administrador precisa usar hash bcrypt válido');
 postgresqlSupportAssert(!str_contains($schema, 'DROP TABLE'), 'schema não pode remover tabelas');
 
 echo "OK: suporte seguro a PostgreSQL validado.\n";

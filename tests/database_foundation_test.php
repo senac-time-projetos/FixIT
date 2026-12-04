@@ -112,10 +112,10 @@ foreach (['usuarios', 'categorias', 'chamados', 'comentarios', 'historico_chamad
     dbAssert(str_contains($installationSql, 'CREATE TABLE IF NOT EXISTS ' . $table), 'instalação precisa criar ' . $table);
 }
 dbAssert(str_contains($installationSql, 'utf8mb4'), 'instalação precisa usar utf8mb4');
-dbAssert(!str_contains($seedSql, 'FixIT@Colab2026'), 'seed não pode conter senha em texto puro');
+dbAssert(!str_contains($seedSql, 'teste123'), 'seed não pode conter senha em texto puro');
 dbAssert(substr_count($seedSql, '$2y$') === 3, 'seed precisa conter três hashes bcrypt');
 preg_match_all('/\$2y\$[^\']+/', $seedSql, $seedHashes);
-$demoPasswords = ['FixIT@Colab2026', 'FixIT@Tecnico2026', 'FixIT@Admin2026'];
+$demoPasswords = ['teste123', 'teste123', 'teste123'];
 foreach ($demoPasswords as $index => $password) {
     dbAssert(password_verify($password, $seedHashes[0][$index] ?? ''), 'hash fictício do seed precisa corresponder à documentação');
 }

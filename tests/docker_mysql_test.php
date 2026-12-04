@@ -48,7 +48,7 @@ dockerDbAssert((string) $pdo->query('SELECT @@character_set_database')->fetchCol
 
 $session = [];
 $auth = new AuthService(new UserRepository($pdo), $session);
-$authenticated = $auth->login('mariana@fixit.test', 'FixIT@Colab2026');
+$authenticated = $auth->login('mariana@fixit.test', 'teste123');
 dockerDbAssert($authenticated !== null && $authenticated['perfil'] === 'colaborador', 'autenticação real precisa validar o hash do seed');
 
 $pdo->beginTransaction();

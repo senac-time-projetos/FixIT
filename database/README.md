@@ -52,9 +52,9 @@ Depois do esquema, importe `database/seeds/demo.sql`. As contas usam endereços
 
 | Perfil | E-mail | Senha local de demonstração |
 | --- | --- | --- |
-| Colaborador | `mariana@fixit.test` | `FixIT@Colab2026` |
-| Técnico | `douglas@fixit.test` | `FixIT@Tecnico2026` |
-| Administrador | `admin@fixit.test` | `FixIT@Admin2026` |
+| Colaborador | `mariana@fixit.test` | `teste123` |
+| Técnico | `douglas@fixit.test` | `teste123` |
+| Administrador | `admin@fixit.test` | `teste123` |
 
 Essas credenciais são exclusivamente fictícias. Altere ou remova as contas antes
 de qualquer ambiente compartilhado.
